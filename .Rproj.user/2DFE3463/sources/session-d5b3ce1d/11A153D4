@@ -1,0 +1,27 @@
+{
+    "id": "11A153D4",
+    "path": "~/webiq-projects/data-science-portfolio/confused-ab-test/r/analyze.R",
+    "project_path": "r/analyze.R",
+    "type": "r_source",
+    "hash": "231761947",
+    "contents": "",
+    "dirty": false,
+    "created": 1773183600063.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "247,0",
+        "scrollLine": "232",
+        "docOutlineVisible": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1773185508,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1773185508660,
+    "read_only": false,
+    "read_only_alternatives": []
+}
